@@ -1,8 +1,8 @@
-# SDI4313 Homework 6 - Relational Databases
+# SDI4313 Homework 7 - Exploratory Data Analysis
 ## University of Oklahoma
 
-This repository contains the files for the instruction and assignment for _Lesson 6: Relational Databases_.
-For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw6_yourname.ipynb_,
+This repository contains the files for the instruction and assignment for _Lesson 7: Exploratory Data Analysis_.
+For this assignment, you will answer questions and run code in a notebook called _sdi4313_hw7_yourname.ipynb_,
 which is located in the _src_ directory of this repository.
 
 If you create a codespace from this repository, it will install _sqlite3 cli_, the command line interface for
