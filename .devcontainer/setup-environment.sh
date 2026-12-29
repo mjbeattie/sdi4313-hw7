@@ -26,10 +26,10 @@ uv run pip check
 echo "Registering the Jupyter kernel..."
 uv run python -m ipykernel install \
     --user \
-    --name="sdi4313-hw6" \
-    --display-name="Python (sdi4313-hw6)"
+    --name="sdi4313-hw7" \
+    --display-name="Python (sdi4313-hw7)"
 
 # Auto-activate uv virtual environment in new interactive shells
 if ! grep -q "source .*/.venv/bin/activate" ~/.bashrc; then
-  echo 'source /workspaces/sdi4313-hw6/.venv/bin/activate' >> ~/.bashrc
+  echo 'source /workspaces/sdi4313-hw7/.venv/bin/activate' >> ~/.bashrc
 fi
