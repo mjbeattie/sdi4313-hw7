@@ -1,5 +1,5 @@
 {
-  "name": "SDI4313 HW6 Python Environment (uv)",
+  "name": "SDI4313 HW7 Python Environment (uv)",
   "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
   "features": {
     "ghcr.io/devcontainers/features/github-cli:1": {}
